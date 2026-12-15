@@ -118,7 +118,7 @@ This repository contains a curated list of DevOps tools across the entire softwa
 
 - **[ArgoCD](https://argoproj.github.io/cd)** - Declarative GitOps CD for Kubernetes #opensource
 - **[AWS CodeDeploy](https://aws.amazon.com/codedeploy/)** - Automated deployments
-- **[Easypanel](https://easypanel.io)** - Self-hosted server panel for deploying Git repositories, Docker images and Compose applications with databases and SSL.
+- **[Easypanel](https://easypanel.io)** - Self-hosted deployment panel for Git repos, Docker images, and Compose apps
 - **[Flux](https://fluxcd.io)** - GitOps for Kubernetes #opensource
 - **[Harness](https://harness.io)** - Software delivery platform
 - **[Humanitec](https://humanitec.com)** - Internal developer platform
