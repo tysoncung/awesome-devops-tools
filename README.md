@@ -336,6 +336,7 @@ This repository contains a curated list of DevOps tools across the entire softwa
 - **[Lightstep](https://lightstep.com)** - Observability platform
 
 ### Status Pages
+- **[SiteWatcher](https://github.com/NikKurkov/sitewatcher)** - Self-hosted website monitoring with public status pages and expiry alerts #opensource
 - **[Statuspage](https://www.atlassian.com/software/statuspage)** - Status page by Atlassian
 - **[Cachet](https://cachethq.io)** - Open-source status page #opensource
 - **[Upptime](https://upptime.js.org)** - GitHub-powered uptime monitor #opensource
