@@ -105,6 +105,7 @@ This repository contains a curated list of DevOps tools across the entire softwa
 
 #### Cloud-Based
 - **[GitHub Actions](https://github.com/features/actions)** - CI/CD for GitHub
+- **[Backport Revert Alert](https://github.com/uniqueopensource/backport-revert-alert)** - GitHub Action that identifies release branches affected by a reverted fix and lists open backports. #opensource
 - **[CircleCI](https://circleci.com)** - Continuous integration and delivery
 - **[Travis CI](https://travis-ci.com)** - Test and deploy with confidence
 - **[Azure Pipelines](https://azure.microsoft.com/en-us/services/devops/pipelines/)** - Build, test, and deploy
