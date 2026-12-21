@@ -310,6 +310,7 @@ This repository contains a curated list of DevOps tools across the entire softwa
 - **[VictoriaMetrics](https://victoriametrics.com)** - Time series database #opensource
 - **[InfluxDB](https://www.influxdata.com)** - Time series database #opensource
 - **[TimescaleDB](https://www.timescale.com)** - Time series database #opensource
+- **[ZeroLog Monitoring Converter](https://github.com/ZerologCH/monitoring-converter)** - Local-first Rust/WASM and CLI converter for monitoring and alert configs across 11 platforms #opensource
 
 ### Log Management
 - **[Elasticsearch](https://www.elastic.co)** - Search and analytics engine #opensource
