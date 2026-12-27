@@ -233,6 +233,7 @@ This repository contains a curated list of DevOps tools across the entire softwa
 - **[Linode](https://www.linode.com)** - Simple cloud infrastructure
 - **[Vultr](https://www.vultr.com)** - High-performance cloud
 - **[Hetzner Cloud](https://www.hetzner.com/cloud)** - German cloud provider
+- **[Apidly Cloud](https://apidly.com/)** - GPU servers for AI workloads, billed per second, with an API, CLI and MCP server
 
 ### Private Cloud
 - **[OpenStack](https://www.openstack.org)** - Open-source cloud platform #opensource
