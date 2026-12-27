@@ -418,6 +418,7 @@ This repository contains a curated list of DevOps tools across the entire softwa
 - **[JMeter](https://jmeter.apache.org)** - Load testing #opensource
 - **[Gatling](https://gatling.io)** - Load testing #opensource
 - **[Locust](https://locust.io)** - Load testing in Python #opensource
+- **[MiniPerf](https://github.com/MaxoPerf/miniperf)** - Runs JMeter, k6, Gatling and Locust load tests from YAML, plus API and browser tests #opensource
 - **[K6](https://k6.io)** - Modern load testing #opensource
 - **[Artillery](https://artillery.io)** - Load testing toolkit #opensource
 - **[BlazeMeter](https://www.blazemeter.com)** - Continuous testing platform
