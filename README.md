@@ -90,6 +90,8 @@ This repository contains a curated list of DevOps tools across the entire softwa
 
 ### Continuous Integration
 
+- **[BloodKit](https://github.com/z99wE/BloodKit)** - CLI + GitHub Action for build/release validation of Blood→Wasm npm modules: ABI compatibility checks that fail CI on breaking changes #opensource
+
 #### Self-Hosted
 - **[Jenkins](https://jenkins.io)** - Leading open-source automation server #opensource
 - **[GitLab CI](https://docs.gitlab.com/ee/ci/)** - Built-in CI/CD with enhanced merge tools #opensource
