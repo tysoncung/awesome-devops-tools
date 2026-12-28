@@ -269,6 +269,7 @@ This repository contains a curated list of DevOps tools across the entire softwa
 - **[Chef](https://www.chef.io)** - Configuration management
 - **[SaltStack](https://saltproject.io)** - Configuration management #opensource
 - **[CFEngine](https://cfengine.com)** - Configuration management
+- **[systemd Service File Generator](https://coldwa.st/systemd-service-generator.html)** - Builds a systemd `.service` unit and its install commands in the browser, flags common start failures
 
 ---
 
