@@ -105,6 +105,7 @@ This repository contains a curated list of DevOps tools across the entire softwa
 
 #### Cloud-Based
 - **[GitHub Actions](https://github.com/features/actions)** - CI/CD for GitHub
+- **[Embody Runners](https://www.testmuai.com/embody/github-actions-runners/)** - Managed Linux and macOS runners for GitHub Actions
 - **[CircleCI](https://circleci.com)** - Continuous integration and delivery
 - **[Travis CI](https://travis-ci.com)** - Test and deploy with confidence
 - **[Azure Pipelines](https://azure.microsoft.com/en-us/services/devops/pipelines/)** - Build, test, and deploy
