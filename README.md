@@ -122,6 +122,7 @@ This repository contains a curated list of DevOps tools across the entire softwa
 - **[Flux](https://fluxcd.io)** - GitOps for Kubernetes #opensource
 - **[Harness](https://harness.io)** - Software delivery platform
 - **[Humanitec](https://humanitec.com)** - Internal developer platform
+- **[MOTSELL Compose Check](https://github.com/motsell/compose-check)** - Zero-dependency MIT Node.js (>=22) ESM CLI and GitHub Action running an offline migration-readiness checklist on normalized Docker Compose JSON (review cues for volumes, host paths, images, dependencies, and external resources; exits 1 only on important cues, not a validator or vulnerability scanner) #opensource
 - **[Octopus Deploy](https://octopus.com)** - Deployment automation
 - **[Spinnaker](https://spinnaker.io)** - Multi-cloud continuous delivery #opensource
 
